@@ -254,7 +254,7 @@ export const SUBCATEGORY_DATA: Record<string, any> = {
     title: "Ready to Complete Your Fitout Project?",
     tagline: "Metro Retail specializes in office & mall fitouts.",
     heroImage: "/images/intro-image.png",
-    desc: ["Book a free fitout consultation and let our experts transform your space. We'll provide a detailed proposal with turnkey solutions and transparent pricing for complete fitout execution.", "At Metro Retail Interiors, fitout is more than construction — it is a seamless orchestration of engineering, craftsmanship, and design execution. Our certified teams deliver end-to-end fitout with unmatched precision, from demolition to final finishing. We manage every element — structural works, MEP, joinery, flooring, ceilings, glazing, and decorative finishes — ensuring consistency, quality, and perfect alignment with the design intent.", "Precision structural modifications to reconfigure layouts for residential and commercial spaces."],
+    desc: ["Book a free fitout consultation and let our experts transform your space. We'll provide a detailed proposal with turnkey solutions and transparent pricing for complete fitout execution.", "At Metro Retail Solutionss, fitout is more than construction — it is a seamless orchestration of engineering, craftsmanship, and design execution. Our certified teams deliver end-to-end fitout with unmatched precision, from demolition to final finishing. We manage every element — structural works, MEP, joinery, flooring, ceilings, glazing, and decorative finishes — ensuring consistency, quality, and perfect alignment with the design intent.", "Precision structural modifications to reconfigure layouts for residential and commercial spaces."],
     stats: [
       { label: "Projects Completed", value: "300+", icon: Award }, { label: "Client Satisfaction", value: "100%", icon: CheckCircle2 }, { label: "Expert Specialists", value: "25+", icon: ShieldCheck }
     ],
@@ -457,7 +457,7 @@ export const SUBCATEGORY_DATA: Record<string, any> = {
     title: "Ready to Build Your Kitchens & Wardrobes?",
     tagline: "Metro Retail: Expert office and retail fitout works.",
     heroImage: "https://images.unsplash.com/photo-1672137233327-37b0c1049e77?auto=format&fit=crop&q=80&w=1200",
-    desc: ["Book a free joinery consultation and let our craftsmen design custom kitchens and wardrobes. We'll provide a detailed proposal with in-house manufacturing and transparent pricing.", "From elegant European-style wardrobes to modern functional kitchens, Metro Retail Interiors combines custom joinery, intelligent space planning, and high-quality materials to create beautiful, durable, and fully integrated storage and cooking solutions.", "Bespoke kitchen cabinets designed and manufactured in our Al Quoz joinery facility with premium materials."],
+    desc: ["Book a free joinery consultation and let our craftsmen design custom kitchens and wardrobes. We'll provide a detailed proposal with in-house manufacturing and transparent pricing.", "From elegant European-style wardrobes to modern functional kitchens, Metro Retail Solutionss combines custom joinery, intelligent space planning, and high-quality materials to create beautiful, durable, and fully integrated storage and cooking solutions.", "Bespoke kitchen cabinets designed and manufactured in our Al Quoz joinery facility with premium materials."],
     stats: [
       { label: "Projects Completed", value: "300+", icon: Award }, { label: "Client Satisfaction", value: "100%", icon: CheckCircle2 }, { label: "Expert Specialists", value: "25+", icon: ShieldCheck }
     ],
@@ -1450,7 +1450,7 @@ export const SUBCATEGORY_DATA: Record<string, any> = {
     title: "Ready to Create Your Custom Furniture?",
     tagline: "Metro Retail specializes in office & showroom fitouts.",
     heroImage: "/images/customised_furniture_dubai_r2/tv-units-3.webp",
-    desc: ["Book a free furniture consultation and let our craftsmen design bespoke pieces. We'll provide a detailed proposal with custom joinery and transparent pricing for your furniture project.", "Metro Retail Interiors designs and manufactures bespoke furniture including sofas, tables, consoles, beds, benches, shelving, and more — all tailored to your style and space requirements. Every piece is custom-made in our Al Quoz joinery facility using premium materials and expert craftsmanship.", "Customized console design crafted for elegance, functionality, and a perfect fit for modern living spaces."],
+    desc: ["Book a free furniture consultation and let our craftsmen design bespoke pieces. We'll provide a detailed proposal with custom joinery and transparent pricing for your furniture project.", "Metro Retail Solutionss designs and manufactures bespoke furniture including sofas, tables, consoles, beds, benches, shelving, and more — all tailored to your style and space requirements. Every piece is custom-made in our Al Quoz joinery facility using premium materials and expert craftsmanship.", "Customized console design crafted for elegance, functionality, and a perfect fit for modern living spaces."],
     stats: [
       { label: "Projects Completed", value: "300+", icon: Award }, { label: "Client Satisfaction", value: "100%", icon: CheckCircle2 }, { label: "Expert Specialists", value: "25+", icon: ShieldCheck }
     ],
@@ -1663,7 +1663,7 @@ export const SUBCATEGORY_DATA: Record<string, any> = {
     title: "Ready to Create Your Custom Furniture?",
     tagline: "Expert retail fitout works for showrooms and malls.",
     heroImage: "/images/customised_furniture_dubai_r2/tv-units-3.webp",
-    desc: ["Book a free furniture consultation and let our craftsmen design bespoke pieces. We'll provide a detailed proposal with custom joinery and transparent pricing for your furniture project.", "Metro Retail Interiors designs and manufactures bespoke furniture including sofas, tables, consoles, beds, benches, shelving, and more — all tailored to your style and space requirements. Every piece is custom-made in our Al Quoz joinery facility using premium materials and expert craftsmanship.", "Customized console design crafted for elegance, functionality, and a perfect fit for modern living spaces."],
+    desc: ["Book a free furniture consultation and let our craftsmen design bespoke pieces. We'll provide a detailed proposal with custom joinery and transparent pricing for your furniture project.", "Metro Retail Solutionss designs and manufactures bespoke furniture including sofas, tables, consoles, beds, benches, shelving, and more — all tailored to your style and space requirements. Every piece is custom-made in our Al Quoz joinery facility using premium materials and expert craftsmanship.", "Customized console design crafted for elegance, functionality, and a perfect fit for modern living spaces."],
     stats: [
       { label: "Projects Completed", value: "300+", icon: Award }, { label: "Client Satisfaction", value: "100%", icon: CheckCircle2 }, { label: "Expert Specialists", value: "25+", icon: ShieldCheck }
     ],
@@ -2163,7 +2163,7 @@ export const SUBCATEGORY_DATA: Record<string, any> = {
     title: "Ready to Get Your Authority Approvals?",
     tagline: "Delivering premium retail showrooms & office fitouts.",
     heroImage: "/images/authority_approvals_dubai_r2/services_authority_approvals_dubai_municipality_approvals.webp",
-    desc: ["Book a free approvals consultation and let our DM-certified engineers handle your permits. We'll provide a detailed proposal with timelines and transparent pricing for all authority submissions.", "Navigating 's regulatory landscape requires expertise and precision. Metro Retail Interiors handles all drawings, submissions, and NOCs for Municipality, Development Authority (DDA), RERA, Civil Defense, and utilities. Whether you're opening an F&B venue, renovating a commercial space, or developing a residential project, we ensure full compliance and timely approvals so your project moves forward without delays.", "Municipality Approvals tailored for reliable and high-quality authority approvals execution."],
+    desc: ["Book a free approvals consultation and let our DM-certified engineers handle your permits. We'll provide a detailed proposal with timelines and transparent pricing for all authority submissions.", "Navigating 's regulatory landscape requires expertise and precision. Metro Retail Solutionss handles all drawings, submissions, and NOCs for Municipality, Development Authority (DDA), RERA, Civil Defense, and utilities. Whether you're opening an F&B venue, renovating a commercial space, or developing a residential project, we ensure full compliance and timely approvals so your project moves forward without delays.", "Municipality Approvals tailored for reliable and high-quality authority approvals execution."],
     stats: [
       { label: "Projects Completed", value: "300+", icon: Award }, { label: "Client Satisfaction", value: "100%", icon: CheckCircle2 }, { label: "Expert Specialists", value: "25+", icon: ShieldCheck }
     ],
@@ -2886,7 +2886,7 @@ export const NESTED_SERVICE_DATA: Record<string, any> = {
       },
       {
         slug: "luggage",
-        img: "https://images.unsplash.com/photo-1553531384-cc64ac80f931?auto=format&fit=crop&q=80&w=800",
+        img: "/Luggage/WhatsApp Image 2026-12-21 at 10.39.03.jpeg",
         title: "Luggage",
         description: "Specialized retail fitouts for luggage and travel accessories.",
         tags: ["Luggage", "Travel", "Retail"],
@@ -2895,7 +2895,7 @@ export const NESTED_SERVICE_DATA: Record<string, any> = {
       },
       {
         slug: "beauty-and-personal-care",
-        img: "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&q=80&w=800",
+        img: "/Shop/WhatsApp Image 2026-12-21 at 10.38.49.jpeg",
         title: "Beauty And Personal Care",
         description: "Completed projects for top brands like Nyka, MAC, Maybelline, and Sephora.",
         tags: ["Beauty", "Cosmetics", "Retail"],
@@ -2904,7 +2904,7 @@ export const NESTED_SERVICE_DATA: Record<string, any> = {
       },
       {
         slug: "electronics",
-        img: "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&q=80&w=800",
+        img: "/images/electronics_retail_1790599170084.jpg",
         title: "Electronics",
         description: "State-of-the-art electronics showrooms for brands like SAMSUNG, CROMA, VIVO, and Apple.",
         tags: ["Electronics", "Technology", "Retail"],
@@ -2913,7 +2913,7 @@ export const NESTED_SERVICE_DATA: Record<string, any> = {
       },
       {
         slug: "jewellery",
-        img: "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&q=80&w=800",
+        img: "/images/jewellery_retail_1790599208044.jpg",
         title: "Jewellery",
         description: "Luxury jewellery store fitouts for Blue stone, Malabar, GIVA, MIA, and Caratlane.",
         tags: ["Jewellery", "Luxury", "Retail"],
@@ -2922,7 +2922,7 @@ export const NESTED_SERVICE_DATA: Record<string, any> = {
       },
       {
         slug: "kids-and-toys",
-        img: "https://images.unsplash.com/photo-1566576721346-d4a3b4eaeb55?auto=format&fit=crop&q=80&w=800",
+        img: "/images/toys_retail_1790599223166.jpg",
         title: "Kids & Toys",
         description: "Vibrant and engaging toy stores for Hamleys, ToysRus, and Hot Wheels.",
         tags: ["Kids", "Toys", "Retail"],
@@ -2931,7 +2931,7 @@ export const NESTED_SERVICE_DATA: Record<string, any> = {
       },
       {
         slug: "watches",
-        img: "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&q=80&w=800",
+        img: "/images/watches_retail_1790664080576.jpg",
         title: "Watches",
         description: "Precision watch boutique designs for Titan, Helios, Fossil, and Casio.",
         tags: ["Watches", "Accessories", "Retail"],
@@ -2940,7 +2940,7 @@ export const NESTED_SERVICE_DATA: Record<string, any> = {
       },
       {
         slug: "retail-store-design",
-        img: "https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?auto=format&fit=crop&q=80&w=800",
+        img: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&q=80&w=800",
         title: "Retail Store Design",
         description: "Retail Store Design services",
         tags: ["Retail", "Design"],
@@ -2949,7 +2949,7 @@ export const NESTED_SERVICE_DATA: Record<string, any> = {
       },
       {
         slug: "luxury-retail-interior-design",
-        img: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&q=80&w=800",
+        img: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&q=80&w=800",
         title: "Luxury Retail Interior Design",
         description: "Luxury Retail Interior Design services",
         tags: ["Luxury", "Retail"],
@@ -2958,7 +2958,7 @@ export const NESTED_SERVICE_DATA: Record<string, any> = {
       },
       {
         slug: "store-fitout-company",
-        img: "https://images.unsplash.com/photo-1555529902-5261145633bf?auto=format&fit=crop&q=80&w=800",
+        img: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&q=80&w=800",
         title: "Store Fitout Company",
         description: "Store Fitout Company services",
         tags: ["Fitout", "Retail"],
@@ -2967,7 +2967,7 @@ export const NESTED_SERVICE_DATA: Record<string, any> = {
       },
       {
         slug: "retail-fitout-services",
-        img: "/images/fixed_ai/retail_fitout_broken_1790666226495.jpg",
+        img: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=800",
         title: "Retail Fitout Services",
         description: "Retail Fitout Services",
         tags: ["Fitout", "Services"],
@@ -2976,7 +2976,7 @@ export const NESTED_SERVICE_DATA: Record<string, any> = {
       },
       {
         slug: "boutique-interior-design",
-        img: "https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&q=80&w=800",
+        img: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&q=80&w=800",
         title: "Boutique Interior Design",
         description: "Boutique Interior Design services",
         tags: ["Boutique", "Design"],
@@ -2985,7 +2985,7 @@ export const NESTED_SERVICE_DATA: Record<string, any> = {
       },
       {
         slug: "flagship-store-design",
-        img: "/images/fixed_ai/flagship_store.jpg",
+        img: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&q=80&w=800",
         title: "Flagship Store Design",
         description: "Flagship Store Design services",
         tags: ["Flagship", "Design"],
@@ -2994,7 +2994,7 @@ export const NESTED_SERVICE_DATA: Record<string, any> = {
       },
       {
         slug: "pop-up-store-design-services",
-        img: "https://images.unsplash.com/photo-1579298245158-33e8f568f7d3?auto=format&fit=crop&q=80&w=800",
+        img: "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&q=80&w=800",
         title: "Pop-Up Store Design Services",
         description: "Pop-Up Store Design Services",
         tags: ["Pop-Up", "Design"],
@@ -3003,7 +3003,7 @@ export const NESTED_SERVICE_DATA: Record<string, any> = {
       },
       {
         slug: "retail-space-design-experts",
-        img: "/images/fixed_ai/retail_space.jpg",
+        img: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=800",
         title: "Retail Space Design Experts",
         description: "Retail Space Design Experts services",
         tags: ["Retail", "Experts"],
@@ -3012,7 +3012,7 @@ export const NESTED_SERVICE_DATA: Record<string, any> = {
       },
       {
         slug: "retail-commercial-fitout",
-        img: "https://images.unsplash.com/photo-1560264280-88b68371db39?auto=format&fit=crop&q=80&w=800",
+        img: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=80&w=800",
         title: "Retail & Commercial Fitout",
         description: "Retail & Commercial Fitout services",
         tags: ["Commercial", "Fitout"],
@@ -3033,89 +3033,62 @@ export const NESTED_SERVICE_DATA: Record<string, any> = {
     gallery: [
       {
         slug: "office-interior-design",
-        img: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&q=80&w=800",
-        title: "Office Interior Design",
-        description: "Office Interior Design services",
-        tags: ["Office", "Design"],
-        bullets: ["Space planning", "Ergonomic furniture", "Lighting"],
+        img: "https://images.unsplash.com/photo-1517502884422-41eaead166d4?auto=format&fit=crop&q=80&w=800",
+        title: "CEO Room",
+        description: "Bespoke executive suites designed for leadership and privacy.",
+        tags: ["Executive", "Luxury"],
+        bullets: ["Bespoke executive desk", "Acoustic paneling", "Private lounge seating"],
         buttonText: "VIEW DETAILS →"
       },
       {
         slug: "modern-office-interior-design",
         img: "https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&q=80&w=800",
-        title: "Modern Office Interior Design",
-        description: "Modern Office Interior Design services",
-        tags: ["Modern", "Office"],
-        bullets: ["Contemporary aesthetics", "Smart tech integration", "Collaborative zones"],
+        title: "Workstations",
+        description: "Ergonomic modular workstations built for productivity and collaboration.",
+        tags: ["Modular", "Ergonomic"],
+        bullets: ["Integrated cable management", "Acoustic desk dividers", "Ergonomic seating"],
         buttonText: "VIEW DETAILS →"
       },
       {
         slug: "commercial-office-design",
-        img: "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&q=80&w=800",
-        title: "Commercial Office Design",
-        description: "Commercial Office Design services",
-        tags: ["Commercial", "Office"],
-        bullets: ["Corporate identity", "Efficient layouts", "Acoustic solutions"],
+        img: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&q=80&w=800",
+        title: "Boardroom",
+        description: "High-impact boardrooms equipped for executive presentations and strategy.",
+        tags: ["Boardroom", "AV Ready"],
+        bullets: ["Custom conference table", "Integrated AV & lighting", "Soundproofed walls"],
         buttonText: "VIEW DETAILS →"
       },
       {
         slug: "corporate-office-interior",
-        img: "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&q=80&w=800",
-        title: "Corporate Office Interior",
-        description: "Corporate Office Interior services",
-        tags: ["Corporate", "Interior"],
-        bullets: ["Executive suites", "Boardrooms", "Reception areas"],
+        img: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=800",
+        title: "Reception Desk",
+        description: "Statement reception desks that create a lasting first impression.",
+        tags: ["Reception", "Branding"],
+        bullets: ["Custom millwork & stone", "Backlit brand signage", "Concealed storage"],
         buttonText: "VIEW DETAILS →"
       },
       {
         slug: "turnkey-office-fitout",
-        img: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&q=80&w=800",
-        title: "Turnkey Office Fitout",
-        description: "Turnkey Office Fitout services",
-        tags: ["Turnkey", "Fitout"],
-        bullets: ["End-to-end execution", "MEP & IT", "Joinery"],
-        buttonText: "VIEW DETAILS →"
-      },
-      {
-        slug: "office-renovation-services",
-        img: "/images/fixed_ai/office_fitout_broken_1790666253062.jpg",
-        title: "Office Renovation Services",
-        description: "Office Renovation Services",
-        tags: ["Renovation", "Office"],
-        bullets: ["Workspace upgrades", "Minimal disruption", "Modernization"],
+        img: "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&q=80&w=800",
+        title: "Waiting Area",
+        description: "Comfortable, refined waiting lounges for clients and visitors.",
+        tags: ["Lounge", "Hospitality"],
+        bullets: ["Plush guest seating", "Ambient lighting", "Coffee & magazine nook"],
         buttonText: "VIEW DETAILS →"
       },
       {
         slug: "luxury-office-design",
-        img: "https://images.unsplash.com/photo-1517502884422-41eaead166d4?auto=format&fit=crop&q=80&w=800",
-        title: "Luxury Office Design",
-        description: "Luxury Office Design services",
-        tags: ["Luxury", "Office"],
-        bullets: ["Premium materials", "Bespoke furniture", "Executive comfort"],
-        buttonText: "VIEW DETAILS →"
-      },
-      {
-        slug: "office-space-planning",
-        img: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=800",
-        title: "Office Space Planning",
-        description: "Office Space Planning services",
-        tags: ["Space Planning", "Office"],
-        bullets: ["Workflow optimization", "Zoning", "Compliance"],
-        buttonText: "VIEW DETAILS →"
-      },
-      {
-        slug: "workspace-interior-solutions",
-        img: "/images/fixed_ai/office_fitout_broken_1790666253062.jpg",
-        title: "Workspace Interior Solutions",
-        description: "Workspace Interior Solutions",
-        tags: ["Workspace", "Solutions"],
-        bullets: ["Flexible seating", "Wellness focus", "Biophilic design"],
+        img: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&q=80&w=800",
+        title: "Glass Meeting Room",
+        description: "Sleek double-glazed meeting rooms with acoustic privacy and natural light.",
+        tags: ["Glass", "Acoustic"],
+        bullets: ["Double-glazed partitions", "Smart film / frosting", "Seamless floor-to-ceiling"],
         buttonText: "VIEW DETAILS →"
       }
     ]
   },
   "restaurant-fitout": {
-    title: "Ready to Transform Your Restaurant?",
+    title: "Ready to Transform Your F & B?",
     tagline: "Metro Retail builds premium office & mall fitouts.",
     heroImage: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80",
     desc: ["We specialize in creating immersive F&B environments, from cozy cafes to luxury fine dining restaurants.", "Our turnkey restaurant fitout services cover everything from front-of-house aesthetics to commercial kitchen MEP."],
@@ -3126,92 +3099,56 @@ export const NESTED_SERVICE_DATA: Record<string, any> = {
     gallery: [
       {
         slug: "restaurant-interior-design",
-        img: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=800",
-        title: "Restaurant Interior Design",
-        description: "Restaurant Interior Design services",
-        tags: ["Restaurant", "Design"],
-        bullets: ["Concept development", "Dining flow", "Lighting"],
+        img: "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&q=80&w=800",
+        title: "Main Counter Area",
+        description: "Bespoke service and billing counters tailored for high-volume Indian F&B outlets.",
+        tags: ["Counter", "F&B"],
+        bullets: ["Custom millwork & stone", "POS & display integration", "Queue-friendly layout"],
         buttonText: "VIEW DETAILS →"
       },
       {
         slug: "cafe-interior-design-services",
-        img: "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&q=80&w=800",
-        title: "Cafe Interior Design Services",
-        description: "Cafe Interior Design Services",
-        tags: ["Cafe", "Design"],
-        bullets: ["Cozy atmosphere", "Counter design", "Seating layouts"],
+        img: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=800",
+        title: "Dining Area",
+        description: "Warm, inviting Indian dining spaces balancing comfort, acoustics, and table turnover.",
+        tags: ["Dining", "Hospitality"],
+        bullets: ["Bespoke booth & table seating", "Ambient warm lighting", "Acoustic ceiling treatment"],
         buttonText: "VIEW DETAILS →"
       },
       {
         slug: "restaurant-fitout-company",
-        img: "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&q=80&w=800",
-        title: "Restaurant Fitout Company",
-        description: "Restaurant Fitout Company services",
-        tags: ["Fitout", "Restaurant"],
-        bullets: ["Kitchen MEP", "Turnkey execution", "Joinery"],
+        img: "https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&q=80&w=800",
+        title: "Food Preparation Area",
+        description: "Hygienic, stainless-steel commercial kitchens engineered for Indian culinary workflows.",
+        tags: ["Kitchen", "MEP"],
+        bullets: ["SS 304 prep stations", "Heavy-duty exhaust & hood", "Anti-skid commercial flooring"],
         buttonText: "VIEW DETAILS →"
       },
       {
         slug: "fine-dining-interior-design",
-        img: "https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&q=80&w=800",
-        title: "Fine Dining Interior Design",
-        description: "Fine Dining Interior Design services",
-        tags: ["Fine Dining", "Design"],
-        bullets: ["Luxury finishes", "Acoustic comfort", "Ambient lighting"],
+        img: "https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&q=80&w=800",
+        title: "Bar Counter",
+        description: "Statement bar counters with backlit bottle displays and ergonomic bartender stations.",
+        tags: ["Bar", "Design"],
+        bullets: ["Backlit onyx / stone fascia", "Under-bar refrigeration", "Custom brass & wood accents"],
         buttonText: "VIEW DETAILS →"
       },
       {
         slug: "luxury-restaurant-design",
-        img: "https://images.unsplash.com/photo-1544148103-0773bf10d330?auto=format&fit=crop&q=80&w=800",
-        title: "Luxury Restaurant Design",
-        description: "Luxury Restaurant Design services",
-        tags: ["Luxury", "Restaurant"],
-        bullets: ["Premium materials", "Bespoke furniture", "Exclusive atmosphere"],
+        img: "https://images.unsplash.com/photo-1537047902294-62a40c20a6ae?auto=format&fit=crop&q=80&w=800",
+        title: "Outdoor Dining",
+        description: "Weather-resistant patio and courtyard dining areas with lush Indian greenery.",
+        tags: ["Outdoor", "Patio"],
+        bullets: ["All-weather furniture", "Pergola & misting systems", "Festive string & accent lighting"],
         buttonText: "VIEW DETAILS →"
       },
       {
         slug: "fast-food-restaurant-design",
-        img: "https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&q=80&w=800",
-        title: "Fast Food Restaurant Design",
-        description: "Fast Food Restaurant Design services",
-        tags: ["Fast Food", "Design"],
-        bullets: ["High traffic flow", "Durable materials", "Vibrant branding"],
-        buttonText: "VIEW DETAILS →"
-      },
-      {
-        slug: "food-court-interior-design",
-        img: "/images/fixed_ai/restaurant_fitout_broken_1790666280539.jpg",
-        title: "Food Court Interior Design",
-        description: "Food Court Interior Design services",
-        tags: ["Food Court", "Design"],
-        bullets: ["Space optimization", "Shared seating", "Vendor integration"],
-        buttonText: "VIEW DETAILS →"
-      },
-      {
-        slug: "restaurant-renovation-experts",
-        img: "https://images.unsplash.com/photo-1564834724105-918b73d1b9e0?auto=format&fit=crop&q=80&w=800",
-        title: "Restaurant Renovation Experts",
-        description: "Restaurant Renovation Experts",
-        tags: ["Renovation", "Restaurant"],
-        bullets: ["Quick turnaround", "Concept refresh", "Kitchen upgrades"],
-        buttonText: "VIEW DETAILS →"
-      },
-      {
-        slug: "f-b-interior-design",
-        img: "/images/fixed_ai/fb_interior.jpg",
-        title: "F&B Interior Design",
-        description: "F&B Interior Design services",
-        tags: ["F&B", "Design"],
-        bullets: ["Beverage stations", "Bar design", "Dining flow"],
-        buttonText: "VIEW DETAILS →"
-      },
-      {
-        slug: "turnkey-restaurant-fitout",
-        img: "/images/fixed_ai/turnkey_restaurant.jpg",
-        title: "Turnkey Restaurant Fitout",
-        description: "Turnkey Restaurant Fitout services",
-        tags: ["Turnkey", "Fitout"],
-        bullets: ["End-to-end solutions", "Authority approvals", "Project management"],
+        img: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&q=80&w=800",
+        title: "Cold Storage",
+        description: "Insulated walk-in chillers and freezer rooms built for commercial F&B compliance.",
+        tags: ["Cold Storage", "MEP"],
+        bullets: ["PUF insulated panels", "Digital temperature control", "Hygienic epoxy flooring"],
         buttonText: "VIEW DETAILS →"
       }
     ]
@@ -3291,7 +3228,21 @@ export const NESTED_SERVICE_DATA: Record<string, any> = {
     contentTitle: "Luggage Store Interior Design",
     contentDesc: "Our luggage store interiors are designed for heavy-duty shelving, space optimization, and compelling brand storytelling to elevate the travel retail experience.",
     gallery: [
-      { img: "/images/retail_ai/luggage_ai.jpg", title: "Premium Luggage Display", description: "Modern shelving for travel bags.", tags: ["Luggage", "Retail"] }
+      { img: "/Luggage/WhatsApp Image 2026-12-21 at 10.39.03.jpeg", title: "Luggage Showroom Fitout", description: "Custom travel retail display and shelving.", tags: ["Luggage", "Retail"] },
+      { img: "/Luggage/WhatsApp Image 2026-12-21 at 10.39.04 (1).jpeg", title: "Luggage Store Interior", description: "Bespoke wall units and lighting.", tags: ["Luggage", "Retail"] },
+      { img: "/Luggage/WhatsApp Image 2026-12-21 at 10.39.04 (2).jpeg", title: "Travel Gear Display", description: "Heavy-duty shelving for luggage collections.", tags: ["Luggage", "Retail"] },
+      { img: "/Luggage/WhatsApp Image 2026-12-21 at 10.39.04.jpeg", title: "Luggage Retail Concept", description: "Organized aisle and product merchandising.", tags: ["Luggage", "Retail"] },
+      { img: "/Luggage/WhatsApp Image 2026-12-21 at 10.39.05.jpeg", title: "Luggage Wall Shelving", description: "Illuminated display racks for suitcases.", tags: ["Luggage", "Retail"] },
+      { img: "/Luggage/WhatsApp Image 2026-12-21 at 10.39.06.jpeg", title: "Brand Feature Wall", description: "Signature brand wall and luggage showcase.", tags: ["Luggage", "Retail"] },
+      { img: "/Luggage/WhatsApp Image 2026-12-21 at 10.39.07 (1).jpeg", title: "Luggage Storefront", description: "Inviting retail entrance and display.", tags: ["Luggage", "Retail"] },
+      { img: "/Luggage/WhatsApp Image 2026-12-21 at 10.39.07.jpeg", title: "Modular Luggage Racks", description: "Flexible shelving for travel bags and backpacks.", tags: ["Luggage", "Retail"] },
+      { img: "/Luggage/WhatsApp Image 2026-12-21 at 10.39.08.jpeg", title: "Luggage Checkout & Display", description: "Integrated billing counter and product wall.", tags: ["Luggage", "Retail"] },
+      { img: "/Luggage/WhatsApp Image 2026-12-21 at 10.39.09.jpeg", title: "Travel Accessories Zone", description: "Dedicated fixtures for travel essentials.", tags: ["Luggage", "Retail"] },
+      { img: "/Luggage/WhatsApp Image 2026-12-21 at 10.39.12.jpeg", title: "Contemporary Luggage Store", description: "Modern retail fitout with warm accent lighting.", tags: ["Luggage", "Retail"] },
+      { img: "/Luggage/WhatsApp Image 2026-12-21 at 10.39.13 (1).jpeg", title: "Luggage Island Display", description: "Central display units for featured collections.", tags: ["Luggage", "Retail"] },
+      { img: "/Luggage/WhatsApp Image 2026-12-21 at 10.39.13.jpeg", title: "Luggage Retail Lighting", description: "Track and shelf lighting for product clarity.", tags: ["Luggage", "Retail"] },
+      { img: "/Luggage/WhatsApp Image 2026-12-21 at 10.39.14 (1).jpeg", title: "Luggage Boutique Interior", description: "Turnkey execution for luggage retail.", tags: ["Luggage", "Retail"] },
+      { img: "/Luggage/WhatsApp Image 2026-12-21 at 10.39.14.jpeg", title: "Travel Retail Showcase", description: "Clean, high-capacity luggage merchandising.", tags: ["Luggage", "Retail"] }
     ]
   },
   "beauty-and-personal-care": {
@@ -3301,7 +3252,24 @@ export const NESTED_SERVICE_DATA: Record<string, any> = {
     contentTitle: "Beauty & Cosmetics Interior Design",
     contentDesc: "Specialized in luxury beauty retail fitouts, featuring brightly lit makeup display counters and aesthetics resembling premium brands like Nyka, MAC, Maybelline, and Sephora.",
     gallery: [
-      { img: "/images/retail_ai/beauty_ai.jpg", title: "Luxury Beauty Cosmetics", description: "Completed project for beauty brand.", tags: ["Beauty", "Cosmetics"] }
+      { img: "/Shop/WhatsApp Image 2026-12-21 at 10.38.49.jpeg", title: "Beauty & Personal Care Fitout", description: "Luxury beauty retail fitout and display.", tags: ["Beauty", "Cosmetics"] },
+      { img: "/Shop/WhatsApp Image 2026-12-21 at 10.38.52 (1).jpeg", title: "Cosmetics Store Interior", description: "Brightly lit makeup display counters.", tags: ["Beauty", "Cosmetics"] },
+      { img: "/Shop/WhatsApp Image 2026-12-21 at 10.38.52.jpeg", title: "Skincare & Beauty Lounge", description: "Custom shelving and tester stations.", tags: ["Beauty", "Cosmetics"] },
+      { img: "/Shop/WhatsApp Image 2026-12-21 at 10.38.53 (1).jpeg", title: "Beauty Retail Showcase", description: "Modern retail merchandising and lighting.", tags: ["Beauty", "Cosmetics"] },
+      { img: "/Shop/WhatsApp Image 2026-12-21 at 10.38.53 (2).jpeg", title: "Luxury Cosmetics Counter", description: "Bespoke island counters for beauty brands.", tags: ["Beauty", "Cosmetics"] },
+      { img: "/Shop/WhatsApp Image 2026-12-21 at 10.38.53.jpeg", title: "Beauty Storefront", description: "Inviting retail entrance and branding.", tags: ["Beauty", "Cosmetics"] },
+      { img: "/Shop/WhatsApp Image 2026-12-21 at 10.38.54 (1).jpeg", title: "Fragrance & Skincare Wall", description: "Illuminated wall units for premium products.", tags: ["Beauty", "Cosmetics"] },
+      { img: "/Shop/WhatsApp Image 2026-12-21 at 10.38.54.jpeg", title: "Beauty Boutique Fitout", description: "Turnkey execution for cosmetics retail.", tags: ["Beauty", "Cosmetics"] },
+      { img: "/Shop/WhatsApp Image 2026-12-21 at 10.38.55 (1).jpeg", title: "Makeup Display Fixtures", description: "Custom joinery and mirror stations.", tags: ["Beauty", "Cosmetics"] },
+      { img: "/Shop/WhatsApp Image 2026-12-21 at 10.38.55 (2).jpeg", title: "Personal Care Showroom", description: "Clean, high-impact product presentation.", tags: ["Beauty", "Cosmetics"] },
+      { img: "/Shop/WhatsApp Image 2026-12-21 at 10.38.55.jpeg", title: "Beauty Retail Lighting", description: "Precision architectural lighting for cosmetics.", tags: ["Beauty", "Cosmetics"] },
+      { img: "/Shop/WhatsApp Image 2026-12-21 at 10.38.56 (1).jpeg", title: "Cosmetics Checkout Area", description: "Sleek billing counter and impulse displays.", tags: ["Beauty", "Cosmetics"] },
+      { img: "/Shop/WhatsApp Image 2026-12-21 at 10.38.56.jpeg", title: "Beauty Brand Experience", description: "Immersive retail environment for beauty shoppers.", tags: ["Beauty", "Cosmetics"] },
+      { img: "/Shop/WhatsApp Image 2026-12-21 at 10.38.57.jpeg", title: "Skincare Consultation Zone", description: "Dedicated space for beauty consultations.", tags: ["Beauty", "Cosmetics"] },
+      { img: "/Shop/WhatsApp Image 2026-12-21 at 10.38.58 (1).jpeg", title: "Luxury Beauty Gondolas", description: "Modular floor fixtures for cosmetics.", tags: ["Beauty", "Cosmetics"] },
+      { img: "/Shop/WhatsApp Image 2026-12-21 at 10.38.58.jpeg", title: "Beauty & Wellness Store", description: "Refined finishes and brand storytelling.", tags: ["Beauty", "Cosmetics"] },
+      { img: "/Shop/WhatsApp Image 2026-12-21 at 10.38.59 (1).jpeg", title: "Cosmetics Wall Shelving", description: "Backlit shelving for skincare and makeup.", tags: ["Beauty", "Cosmetics"] },
+      { img: "/Shop/WhatsApp Image 2026-12-21 at 10.38.59.jpeg", title: "Beauty Retail Interior", description: "Completed turnkey fitout for beauty brand.", tags: ["Beauty", "Cosmetics"] }
     ]
   },
   "electronics": {
@@ -4148,9 +4116,9 @@ Object.assign(SUBCATEGORY_DATA, {
       { label: "Projects Completed", value: "300+", icon: Award }, { label: "Client Satisfaction", value: "100%", icon: CheckCircle2 }, { label: "Expert Craftsmen", value: "45+", icon: ShieldCheck }
     ],
     process: [
-      { step: "Initial Consultation", desc: "Material selection and site assessment." }, 
-      { step: "Design & Planning", desc: "Detailed shop drawings and pattern layouts." }, 
-      { step: "Execution Phase", desc: "Precision cutting and flawless installation." }, 
+      { step: "Initial Consultation", desc: "Material selection and site assessment." },
+      { step: "Design & Planning", desc: "Detailed shop drawings and pattern layouts." },
+      { step: "Execution Phase", desc: "Precision cutting and flawless installation." },
       { step: "Final Handover", desc: "Polishing, sealing, and final quality checks." }
     ],
     gallery: [

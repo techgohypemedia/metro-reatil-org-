@@ -102,7 +102,7 @@ const FeaturedFitouts = () => {
       <div className="w-full px-6 md:px-16 relative">
         <div className="text-center mb-6 md:mb-8">
           <h2 className="section-title text-brand-dark mb-6 md:mb-8" >
-            OUR TURNKEY <span className="text-brand-gold italic font-normal whitespace-nowrap ml-2" >Fitout</span>
+            OUR COMPLETED TURNKEY <span className="text-brand-gold italic font-normal whitespace-nowrap ml-2" >Fitout</span>
           </h2>
 
           {/* Filter Tabs */}
@@ -155,7 +155,7 @@ const FeaturedFitouts = () => {
                     <div className="w-12 h-[1px] bg-brand-gold group-hover:w-20 transition-all duration-500" />
                   </div>
 
-                  <div className="absolute top-6 right-6 w-10 h-10 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-300 border border-white/20">
+                  <div className="absolute top-6 right-6 w-10 h-10 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center opacity-100 translate-y-0 transition-all duration-300 border border-white/20">
                     <ArrowRight size={16} className="text-white" />
                   </div>
                 </a>
@@ -198,7 +198,7 @@ const FeaturedFitouts = () => {
                         <div className="w-12 h-[1px] bg-brand-gold group-hover:w-20 transition-all duration-500" />
                       </div>
 
-                      <div className="absolute top-6 right-6 w-10 h-10 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-300 border border-white/20">
+                      <div className="absolute top-6 right-6 w-10 h-10 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center opacity-100 translate-y-0 transition-all duration-300 border border-white/20">
                         <ArrowRight size={16} className="text-white" />
                       </div>
                     </motion.a>

@@ -157,7 +157,7 @@ const InhouseManufacturingSection: React.FC = () => {
               />
 
               {/* Click to Zoom Pill */}
-              <div className="absolute top-3 right-3 z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-200 bg-white/95 text-brand-dark text-xs font-semibold px-2.5 py-1 rounded shadow-md flex items-center gap-1.5">
+              <div className="absolute top-3 right-3 z-10 opacity-100 transition-opacity duration-200 bg-white/95 text-brand-dark text-xs font-semibold px-2.5 py-1 rounded shadow-md flex items-center gap-1.5">
                 <Maximize2 className="w-3.5 h-3.5 text-brand-gold" />
                 <span>View Full</span>
               </div>

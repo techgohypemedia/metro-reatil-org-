@@ -137,7 +137,7 @@ export default function DesignersArchitectsPage() {
                   <h3 className="text-xl font-bold font-sans text-white mb-2 group-hover:text-[#E8A020] transition-colors">
                     {service.title}
                   </h3>
-                  <div className="h-0 overflow-hidden group-hover:h-auto group-hover:mt-2 opacity-0 group-hover:opacity-100 transition-all duration-300">
+                  <div className="h-0 overflow-hidden group-hover:h-auto group-hover:mt-2 opacity-100 transition-all duration-300">
                     <p className="text-gray-300 text-sm leading-relaxed mb-4">
                       {service.description}
                     </p>

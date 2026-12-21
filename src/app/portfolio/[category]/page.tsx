@@ -192,7 +192,7 @@ export default function CategoryLandingPage() {
                   <div className="absolute inset-0 bg-brand-dark/20 group-hover:bg-brand-dark/40 transition-colors duration-500" />
 
                   {/* Visual Indicator */}
-                  <div className="absolute top-6 right-6 w-10 h-10 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 shadow-md">
+                  <div className="absolute top-6 right-6 w-10 h-10 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center opacity-100 transition-opacity duration-300 shadow-md">
                     <ChevronRight size={18} className="text-brand-dark" />
                   </div>
                 </div>

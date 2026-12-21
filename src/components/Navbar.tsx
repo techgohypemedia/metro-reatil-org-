@@ -35,9 +35,7 @@ const RETAIL_LINKS = [
   { name: 'LUGGAGES', href: '/portfolio?filter=Retail&subFilter=LUGGAGES' },
   { name: 'BEAUTY & PERSONAL CARE', href: '/portfolio?filter=Retail&subFilter=BEAUTY%20AND%20PERSONAL%20CARE' },
   { name: 'ELECTRONICS', href: '/portfolio?filter=Retail&subFilter=ELECTRONICS' },
-  { name: 'JEWELLERY', href: '/portfolio?filter=Retail&subFilter=JEWELLERY' },
-  { name: 'KIDS TOYS', href: '/portfolio?filter=Retail&subFilter=KIDS%20TOYS' },
-  { name: 'WATCHES', href: '/portfolio?filter=Retail&subFilter=WATCHES' }
+  { name: 'JEWELLERY', href: '/portfolio?filter=Retail&subFilter=JEWELLERY' }
 ];
 
 const SERVICES_LINKS = [

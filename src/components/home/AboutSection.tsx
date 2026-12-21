@@ -74,10 +74,6 @@ const AboutSection = () => {
                </li>
                <li className="flex items-start justify-start gap-2 xl:gap-3 text-brand-dark text-[8px] sm:text-[10px] xl:text-xs font-semibold uppercase tracking-widest">
                   <CheckCircle size={14} className="text-brand-gold w-3 h-3 xl:w-4 xl:h-4 shrink-0 mt-[1px] md:mt-0" />
-                  <span>Paint Work</span>
-               </li>
-               <li className="flex items-start justify-start gap-2 xl:gap-3 text-brand-dark text-[8px] sm:text-[10px] xl:text-xs font-semibold uppercase tracking-widest">
-                  <CheckCircle size={14} className="text-brand-gold w-3 h-3 xl:w-4 xl:h-4 shrink-0 mt-[1px] md:mt-0" />
                   <span>Powder Coating</span>
                </li>
                <li className="flex items-start justify-start gap-2 xl:gap-3 text-brand-dark text-[8px] sm:text-[10px] xl:text-xs font-bold uppercase tracking-widest">

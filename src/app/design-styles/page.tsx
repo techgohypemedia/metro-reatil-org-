@@ -198,7 +198,7 @@ export default function DesignStylesPage() {
                   <h3 className="text-xl md:text-2xl lg:text-lg xl:text-xl font-bold text-white mb-2 leading-snug group-hover:text-brand-gold transition-colors" >
                     {style.name}
                   </h3>
-                  <p className="hidden md:block text-neutral-300 text-sm md:text-base lg:text-xs xl:text-sm leading-relaxed mb-4 font-medium opacity-0 md:group-hover:opacity-100 transition-opacity duration-300 h-0 md:group-hover:h-auto overflow-hidden">
+                  <p className="hidden md:block text-neutral-300 text-sm md:text-base lg:text-xs xl:text-sm leading-relaxed mb-4 font-medium opacity-100 transition-opacity duration-300 h-0 md:group-hover:h-auto overflow-hidden">
                     {style.description}
                   </p>
 

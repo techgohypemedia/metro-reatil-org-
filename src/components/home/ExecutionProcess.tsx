@@ -11,10 +11,10 @@ const PROCESS_PHASES = [
     subtitle: "Shell & Core Clearance & Approvals",
     icon: <HardHat className="w-6 h-6" />,
     img: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1600&auto=format&fit=crop",
-    desc: "Before laying a single brick, our technical engineering division conducts a multi-point site laser survey and MEP audit. We directly coordinate and obtain all required regulatory clearances—including Municipality, Civil Defense, and Mall Management—while building structural safety dust barriers and mobilizing specialized on-site machinery.",
+    desc: "Before laying a single brick, our technical engineering division conducts a multi-point site laser survey and MEP audit. We directly coordinate and obtain all required regulatory clearances—including Municipality, Airport Authority, and Mall Management—while building structural safety dust barriers and mobilizing specialized on-site machinery.",
     highlights: [
       "Laser-guided dimensional surveying",
-      "Civil Defense & Municipality permits",
+      "Airport Authority & Municipality permits",
       "AC load & electrical distribution audits",
       "Dust-free safety hoarding & site setup"
     ],
@@ -68,7 +68,7 @@ const PROCESS_PHASES = [
     subtitle: "Pristine, Brand-Ready Handover",
     icon: <ShieldCheck className="w-6 h-6" />,
     img: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=1600&auto=format&fit=crop",
-    desc: "The final phase focuses on aesthetic detailing, prism architectural light testing, and strict internal snag clearance. We perform extensive electrical load tests and HVAC balance audits before executing a deep clinical sanitization. Your boutique or office is handed over fully powered and ready to load inventory immediately.",
+    desc: "The final phase focuses on aesthetic detailing, prism architectural light testing, and strict internal snag clearance. We perform extensive electrical load tests and HVAC balance audits before executing a deep clinical sanitization. Change to your space is handed over fully powered and ready to load inventory immediately.",
     highlights: [
       "Comprehensive internal snag list clearing",
       "Architectural lighting lux testing",

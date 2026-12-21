@@ -537,8 +537,8 @@ export default function PortfolioClient({ initialProjects }: { initialProjects: 
                       />
 
                       {/* Hover Overlay */}
-                      <div className="absolute inset-0 bg-brand-dark/50 opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-6 md:p-10">
-                        <div className="translate-y-8 group-hover:translate-y-0 transition-transform duration-500">
+                      <div className="absolute inset-0 bg-brand-dark/50 opacity-100 transition-all duration-500 flex flex-col justify-end p-6 md:p-10">
+                        <div className="translate-y-0 transition-transform duration-500">
                           <span className="text-brand-gold text-[9px] lg:text-[7px] font-bold uppercase tracking-[0.3em] mb-1 lg:mb-2 block">{proj.subcategory || "OVERVIEW"}</span>
                           <h3 className="text-2xl lg:text-lg text-white font-sans uppercase tracking-tight mb-1 lg:mb-2 leading-snug">{proj.name}</h3>
 

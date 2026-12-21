@@ -211,9 +211,6 @@ export default function SubcategoryDetailPage() {
             >
               Featured {data.title} Work
             </h2>
-            <p className="text-neutral-400 font-light text-base">
-              Examine the precision and quality of our completed installations.
-            </p>
           </div>
 
           <div>
@@ -236,11 +233,11 @@ export default function SubcategoryDetailPage() {
                           alt={title}
                           className="w-full h-full object-cover group-hover:scale-105 transition-all duration-700"
                         />
-                        {/* Dark Gradient Overlay for readability on hover */}
-                        <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/50 to-transparent opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
+                        {/* Dark Gradient Overlay for readability */}
+                        <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/50 to-transparent opacity-100 transition-opacity duration-500 pointer-events-none" />
 
-                        {/* Hover Content */}
-                        <div className="absolute inset-0 px-3 pt-3 pb-3 sm:p-4 md:p-6 flex flex-col justify-end translate-y-0 opacity-100 md:translate-y-8 md:opacity-0 md:group-hover:translate-y-0 md:group-hover:opacity-100 transition-all duration-500 text-white z-10 pointer-events-none">
+                        {/* Card Content */}
+                        <div className="absolute inset-0 px-3 pt-3 pb-3 sm:p-4 md:p-6 flex flex-col justify-end translate-y-0 opacity-100 transition-all duration-500 text-white z-10 pointer-events-none">
 
                           <div className="hidden md:block">
                             <h3 className="text-[18px] lg:text-[15px] xl:text-lg 2xl:text-xl font-sans text-white uppercase tracking-tight mb-1 lg:mb-2 leading-snug">
@@ -287,11 +284,11 @@ export default function SubcategoryDetailPage() {
                           alt={title}
                           className="w-full h-full object-cover group-hover:scale-105 transition-all duration-700"
                         />
-                        {/* Dark Gradient Overlay for readability on hover */}
-                        <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/50 to-transparent opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
+                        {/* Dark Gradient Overlay for readability */}
+                        <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/50 to-transparent opacity-100 transition-opacity duration-500 pointer-events-none" />
 
-                        {/* Hover Content */}
-                        <div className="absolute inset-0 px-3 pt-3 pb-3 sm:p-4 md:p-6 flex flex-col justify-end translate-y-0 opacity-100 md:translate-y-8 md:opacity-0 md:group-hover:translate-y-0 md:group-hover:opacity-100 transition-all duration-500 text-white z-10 pointer-events-none">
+                        {/* Card Content */}
+                        <div className="absolute inset-0 px-3 pt-3 pb-3 sm:p-4 md:p-6 flex flex-col justify-end translate-y-0 opacity-100 transition-all duration-500 text-white z-10 pointer-events-none">
 
                           <div className="hidden md:block">
                             <h3 className="text-[18px] lg:text-[15px] xl:text-lg 2xl:text-xl font-sans text-white uppercase tracking-tight mb-1 lg:mb-2 leading-snug">

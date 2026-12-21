@@ -85,32 +85,14 @@ const FullServicesSection = ({
     { title: "Retail Fitout", image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&q=80&w=600", category: "RETAIL FITOUT", id: "retail-fitout" },
     { title: "Office Fitout", image: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=600", category: "OFFICE FITOUT", id: "office-fitout" },
     { title: "Restaurant & F&B Fitout", image: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=600", category: "RESTAURANT FITOUT", id: "restaurant-fitout" },
-    { title: "Commercial & Turnkey Solutions", image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&q=80&w=600", category: "COMMERCIAL FITOUT", id: "commercial-contractors" },
-    { title: "Fitout", image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&q=80&w=600", category: "FITOUT EXECUTION", id: "fitout" },
-    { title: "Carpentry", image: "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&q=80&w=600", category: "bespoke carpentry", id: "carpentry" },
-    { title: "Kitchens & Wardrobes", image: "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&q=80&w=600", category: "KITCHEN WARDROBE", id: "kitchens-wardrobes" },
+    { title: "Custom Modular Furnitures", image: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&q=80&w=600", category: "CUSTOM FURNITURE", id: "customised-furniture" },
+    { title: "Kitchens and Wardrobes", image: "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&q=80&w=600", category: "KITCHEN WARDROBE", id: "kitchens-wardrobes" },
     { title: "Decorative Paints", image: "https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&q=80&w=600", category: "DECORATIVE FINISHES", id: "decorative-paint" },
-
-    { title: "Terrazzo Floors", image: "https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&q=80&w=600", category: "TERRAZZO CRAFT", id: "terrazzo" },
-    { title: "Landscaping & Pools", image: "https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&q=80&w=600", category: "LANDSCAPE POOLS", id: "landscaping-pools" },
-    { title: "Automation", image: "https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&q=80&w=600", category: "SMART AUTOMATION", id: "automation" },
     { title: "Stretch Ceiling", image: "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&q=80&w=600", category: "CEILING SYSTEMS", id: "stretch-ceiling" },
-
-    { title: "Property Inspection", image: "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&q=80&w=600", category: "PROPERTY INSPECTION", id: "property-inspection" },
     { title: "MEP & HVAC", image: "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&q=80&w=600", category: "MEP SYSTEMS", id: "mep-hvac" },
-    { title: "Project Management", image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=600", category: "PROJECT MANAGEMENT", id: "project-management" },
-    { title: "Venetian Plasters", image: "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&q=80&w=600", category: "VENETIAN PLASTER", id: "venetian-plasters" },
     { title: "Feature Walls", image: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&q=80&w=600", category: "FEATURE WALLS", id: "feature-walls" },
-    { title: "Artistic Finishes", image: "https://images.unsplash.com/photo-1600573472591-ee6b68d14c68?auto=format&fit=crop&q=80&w=600", category: "ARTISTIC FINISHES", id: "artistic-finishes" },
-    { title: "Custom Furniture", image: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&q=80&w=600", category: "CUSTOM FURNITURE", id: "customised-furniture" },
-    { title: "Air Quality", image: "https://images.unsplash.com/photo-1585338107529-13afc5f02586?auto=format&fit=crop&q=80&w=600", category: "AIR QUALITY SYSTEMS", id: "air-quality" },
-    { title: "Contracting", image: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&q=80&w=600", category: "GENERAL CONTRACTING", id: "contracting" },
-    { title: "Window Glazing", image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=600", category: "WINDOW GLAZING", id: "window-glazing" },
-    { title: "Tile Installation", image: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=600", category: "TILE INSTALLATION", id: "tile-installation" },
-    { title: "Marble Installation", image: "https://images.unsplash.com/photo-1600585154363-67eb9e2e2099?auto=format&fit=crop&q=80&w=600", category: "MARBLE WORKS", id: "marble-installation" },
-    { title: "Gypsum Works", image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&q=80&w=600", category: "GYPSUM WORKS", id: "gypsum-works" },
-    { title: "Property Audits", image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&q=80&w=600", category: "PROPERTY AUDITS", id: "property-audits" },
-    { title: "Authority Approvals", image: "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&q=80&w=600", category: "AUTHORITY APPROVALS", id: "authority-approvals" }
+    { title: "Tile and Marble Installation", image: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=600", category: "TILE & MARBLE", id: "tile-installation" },
+    { title: "Gypsum Works", image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&q=80&w=600", category: "GYPSUM WORKS", id: "gypsum-works" }
   ];
 
   const services = showTabs ? RECOMMENDED_SERVICES_MAP[activeTab] : defaultServices;
@@ -176,7 +158,7 @@ const FullServicesSection = ({
                   </div>
 
                   {/* Hover Indicator */}
-                  <div className="absolute bottom-4 right-4 bg-brand-dark text-white p-2 rounded-full opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-300 shadow-md">
+                  <div className="absolute bottom-4 right-4 bg-brand-dark text-white p-2 rounded-full opacity-100 translate-y-0 transition-all duration-300 shadow-md">
                     <ArrowUpRight size={14} className="text-brand-gold" />
                   </div>
                 </div>
@@ -230,7 +212,7 @@ const FullServicesSection = ({
                       </div>
 
                       {/* Hover Indicator */}
-                      <div className="absolute bottom-4 right-4 bg-brand-dark text-white p-2 rounded-full opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-300 shadow-md">
+                      <div className="absolute bottom-4 right-4 bg-brand-dark text-white p-2 rounded-full opacity-100 translate-y-0 transition-all duration-300 shadow-md">
                         <ArrowUpRight size={14} className="text-brand-gold" />
                       </div>
                     </div>
@@ -252,7 +234,7 @@ const FullServicesSection = ({
               ))}
             </CarouselContent>
 
-            <div className="hidden sm:block opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+            <div className="hidden sm:block opacity-100 transition-opacity duration-300">
               <CarouselPrevious className="absolute left-2 top-1/2 -translate-y-1/2 h-10 w-10 bg-white border border-neutral-200 shadow-lg text-brand-dark hover:bg-brand-gold hover:text-white hover:border-brand-gold z-10" />
               <CarouselNext className="absolute right-2 top-1/2 -translate-y-1/2 h-10 w-10 bg-white border border-neutral-200 shadow-lg text-brand-dark hover:bg-brand-gold hover:text-white hover:border-brand-gold z-10" />
             </div>

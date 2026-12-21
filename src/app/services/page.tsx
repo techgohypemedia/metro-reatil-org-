@@ -329,10 +329,10 @@ export default function ServicesPage() {
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
                 />
 
-                {/* Dark Gradient Overlay for readability on hover */}
-                <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
-                {/* Hover Content */}
-                <div className="absolute inset-x-0 top-0 bottom-[44px] md:bottom-[56px] px-3 pt-3 pb-2 sm:p-4 md:p-6 flex flex-col justify-end translate-y-0 opacity-100 md:translate-y-6 md:opacity-0 md:group-hover:translate-y-0 md:group-hover:opacity-100 transition-all duration-500 z-10 pointer-events-none">
+                {/* Dark Gradient Overlay for readability */}
+                <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-100 transition-opacity duration-500 pointer-events-none" />
+                {/* Card Content */}
+                <div className="absolute inset-x-0 top-0 bottom-[44px] md:bottom-[56px] px-3 pt-3 pb-2 sm:p-4 md:p-6 flex flex-col justify-end translate-y-0 opacity-100 transition-all duration-500 z-10 pointer-events-none">
                   <p className="text-neutral-200 text-[9px] sm:text-[10px] md:text-[13px] lg:text-[11px] xl:text-xs font-light mb-1.5 md:mb-3 leading-relaxed">
                     {service.description}
                   </p>
