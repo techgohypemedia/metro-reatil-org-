@@ -20,6 +20,11 @@ import { Spinner } from "../components/ui/spinner";
 export const metadata = {
   title: "Metro Retail Solutions | Premium Interior Design & Fit-out",
   description: "Metro Retail Solutions defines the standard for high-performance interiors and retail spaces.",
+  icons: {
+    icon: "/logo.png",
+    shortcut: "/logo.png",
+    apple: "/logo.png",
+  },
 };
 
 export default function RootLayout({
