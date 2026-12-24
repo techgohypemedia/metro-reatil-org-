@@ -155,7 +155,7 @@ export const Navbar = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const renderDropdownContent = (title, links, cols = 2, showExplore = false, imageSrc = "https://images.unsplash.com/photo-1600607688969-a5bfcd64bd40?q=80&w=2000&auto=format&fit=crop") => (
+  const renderDropdownContent = (title, links, cols = 2, showExplore = false, imageSrc = "/images/fixed_ai/indian_retail_interior_1.jpg") => (
     <motion.div
       initial={{ opacity: 0, y: -10 }}
       animate={{ opacity: 1, y: 0 }}

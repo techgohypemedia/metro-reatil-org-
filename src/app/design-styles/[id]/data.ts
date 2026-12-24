@@ -209,7 +209,7 @@ export const STYLE_DETAIL_DATA: Record<string, any> = {
       },
       {
         "title": "Light textured walls",
-        "image": "https://images.unsplash.com/photo-1503387762-592dee58c160?auto=format&fit=crop&q=80",
+        "image": "/images/fixed_ai/indian_design_style_1.jpg",
         "description": "Light textured walls tailored for cohesive and refined japandi interiors."
       }
     ],
@@ -233,7 +233,7 @@ export const STYLE_DETAIL_DATA: Record<string, any> = {
     gallery: [
       "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&q=80",
       "https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&q=80",
-      "https://images.unsplash.com/photo-1503387762-592dee58c160?auto=format&fit=crop&q=80"
+      "/images/fixed_ai/indian_design_style_1.jpg"
     ]
   },
   "arabian": {

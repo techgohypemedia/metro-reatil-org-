@@ -1899,7 +1899,7 @@ export const featuredFitouts: FeaturedFitout[] = [
       "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?q=80&w=1400&auto=format&fit=crop",
       "https://images.unsplash.com/photo-1603561591411-07134e71a2a9?q=80&w=1400&auto=format&fit=crop",
       "https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?q=80&w=1400&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1611591475103-4fa1b7765a7f?q=80&w=1400&auto=format&fit=crop",
+      "/images/fixed_ai/indian_retail_interior_1.jpg",
       "https://images.unsplash.com/photo-1596944924616-7b38e7cfac36?q=80&w=1400&auto=format&fit=crop",
       "https://images.unsplash.com/photo-1598560917505-59a3ad559071?q=80&w=1400&auto=format&fit=crop",
       "https://images.unsplash.com/photo-1539185441755-769473a23570?q=80&w=1400&auto=format&fit=crop"
@@ -1928,7 +1928,7 @@ export const featuredFitouts: FeaturedFitout[] = [
       "https://images.unsplash.com/photo-1603561591411-07134e71a2a9?q=80&w=1400&auto=format&fit=crop",
       "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?q=80&w=1400&auto=format&fit=crop",
       "https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?q=80&w=1400&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1611591475103-4fa1b7765a7f?q=80&w=1400&auto=format&fit=crop",
+      "/images/fixed_ai/indian_retail_interior_1.jpg",
       "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?q=80&w=1400&auto=format&fit=crop",
       "https://images.unsplash.com/photo-1598560917505-59a3ad559071?q=80&w=1400&auto=format&fit=crop",
       "https://images.unsplash.com/photo-1535632787350-4e68ef0ac584?q=80&w=1400&auto=format&fit=crop"

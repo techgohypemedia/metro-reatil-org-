@@ -39,7 +39,7 @@ const SUBCATEGORY_DETAILS: Record<string, {
     intro: "Individually Crafted Walk-In Closets and Smart High-Capacity Dressing Units",
     description: "We assemble dressing chambers using custom glass-front wardrobes, integrated soft LED shelves, private vanity bureaus, and luxury drawers. Every timber grain is chosen to align perfectly with the home architectural theme.",
     gallery: [
-      "https://images.unsplash.com/photo-1558882224-cca166733360?auto=format&fit=crop&q=80&w=800",
+      "/images/fixed_ai/indian_portfolio_interior_1.jpg",
       "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&q=80&w=800",
       "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&q=80&w=800",
       "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&q=80&w=800"
@@ -51,7 +51,7 @@ const SUBCATEGORY_DETAILS: Record<string, {
     description: "Delivering customized floating wooden vanity consoles, floor-to-ceiling mirror panels, integrated storage niches, and premium plumbing works. Turn your bathrooms into premium personal spa havens.",
     gallery: [
       "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1620626011761-996317b6979a?auto=format&fit=crop&q=80&w=800",
+      "/images/fixed_ai/indian_portfolio_interior_1.jpg",
       "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&q=80&w=800",
       "https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&q=80&w=800"
     ]

@@ -115,7 +115,7 @@ export const SUBCATEGORY_DATA: Record<string, any> = {
       { step: "CNC Fabrication", desc: "Using advanced automated machinery for perfect cutting, grooving, and edge-banding." },
       { step: "On-Site Assembly", desc: "Expert, careful installation by our master carpenters ensuring seamless joints and perfect alignments." }
     ],
-    gallery: ["/images/phase_02_prefabrication.png", "https://images.unsplash.com/photo-1503387762-592dee58c160?auto=format&fit=crop&q=80", "https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&q=80", "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&q=80"]
+    gallery: ["/images/phase_02_prefabrication.png", "/images/fixed_ai/indian_design_style_1.jpg", "https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&q=80", "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&q=80"]
   },
   "flooring": {
     title: "Premium Flooring Solutions",
@@ -247,7 +247,7 @@ export const SUBCATEGORY_DATA: Record<string, any> = {
       { step: "Application", desc: "Expert, layered troweling of microcement or precise, seamless pattern-matching of luxury wallpaper." },
       { step: "Protective Coating", desc: "Applying heavy-duty matte or gloss sealants to protect against high-traffic wear and moisture." }
     ],
-    gallery: ["https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&q=80", "https://images.unsplash.com/photo-1584515901407-c87d5696c73c?auto=format&fit=crop&q=80", "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&q=80", "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&q=80"]
+    gallery: ["https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&q=80", "/images/fixed_ai/indian_service_fitout_1.jpg", "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&q=80", "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&q=80"]
   }
   ,
   "fitout": {

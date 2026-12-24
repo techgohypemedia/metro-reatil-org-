@@ -36,7 +36,7 @@ const CATEGORY_DETAILS: Record<string, {
       {
         title: "Wardrobes & Closets",
         slug: "wardrobes",
-        image: "https://images.unsplash.com/photo-1558882224-cca166733360?auto=format&fit=crop&q=80&w=800",
+        image: "/images/fixed_ai/indian_portfolio_interior_1.jpg",
         desc: "Bespoke walk-in closets, dressing cabinets, and timber wardrobe integrations."
       },
       {

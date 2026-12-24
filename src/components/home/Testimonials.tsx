@@ -12,7 +12,7 @@ const Testimonials = () => {
       name: "Ahmad Masarani",
       role: "Gerard Cafe",
       photo: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=2070&auto=format&fit=crop",
-      logo: "https://mattermind.ae/wp-content/uploads/2023/06/gerard-logo.png"
+      logo: "/logo.png"
     },
     {
       text: "Collaborating with Metro Retail Solutions has been truly seamless. Their expertise, attention to detail, and deep understanding of our vision have consistently stood out. Their professionalism and ease of working together make every project a delightful experience.",
