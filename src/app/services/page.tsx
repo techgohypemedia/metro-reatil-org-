@@ -103,7 +103,7 @@ const services = [
   {
     id: 'property-inspection',
     title: 'Property Inspection',
-    description: 'Property Inspection delivered with precise execution and authority-ready planning.',
+    description: 'Comprehensive site audits, structural checks, and snag assessments before handover.',
     image: 'https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&q=80&w=600',
     tags: ['Property Inspection', 'All Sectors'],
     href: '/services/property-inspection',
@@ -111,7 +111,7 @@ const services = [
   {
     id: 'mep-hvac',
     title: 'MEP & HVAC',
-    description: 'MEP & HVAC delivered with precise execution and authority-ready planning.',
+    description: 'Integrated mechanical, electrical, plumbing, and climate-control engineering.',
     image: 'https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&q=80&w=600',
     tags: ['MEP Systems', 'Commercial'],
     href: '/services/mep-hvac',
@@ -119,7 +119,7 @@ const services = [
   {
     id: 'project-management',
     title: 'Project Management',
-    description: 'Project Management delivered with precise execution and authority-ready planning.',
+    description: 'End-to-end scheduling, vendor coordination, and quality control from start to handover.',
     image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=600',
     tags: ['Project Management', 'All Sectors'],
     href: '/services/project-management',
@@ -127,7 +127,7 @@ const services = [
   {
     id: 'venetian-plasters',
     title: 'Venetian Plasters',
-    description: 'Venetian Plasters delivered with precise execution and authority-ready planning.',
+    description: 'Hand-troweled lime and marble-dust plasters for rich, textured luxury walls.',
     image: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&q=80&w=600',
     tags: ['Venetian Plaster', 'Home'],
     href: '/services/venetian-plasters',
@@ -135,7 +135,7 @@ const services = [
   {
     id: 'feature-walls',
     title: 'Feature Walls',
-    description: 'Feature Walls delivered with precise execution and authority-ready planning.',
+    description: 'Statement architectural walls combining wood, stone, metal, and backlit accents.',
     image: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&q=80&w=600',
     tags: ['Feature Walls', 'Retail'],
     href: '/services/feature-walls',
@@ -143,7 +143,7 @@ const services = [
   {
     id: 'artistic-finishes',
     title: 'Artistic Finishes',
-    description: 'Artistic Finishes delivered with precise execution and authority-ready planning.',
+    description: 'Bespoke surface treatments, metallic patinas, and custom wall textures.',
     image: 'https://images.unsplash.com/photo-1600573472591-ee6b68d14c68?auto=format&fit=crop&q=80&w=600',
     tags: ['Artistic Finishes', 'Home'],
     href: '/services/artistic-finishes',
@@ -151,7 +151,7 @@ const services = [
   {
     id: 'customised-furniture',
     title: 'Custom Furniture',
-    description: 'Custom Furniture delivered with precise execution and authority-ready planning.',
+    description: 'Tailor-made modular and bespoke furniture engineered for durability and style.',
     image: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&q=80&w=600',
     tags: ['Custom Furniture', 'Home'],
     href: '/services/customised-furniture',
@@ -159,7 +159,7 @@ const services = [
   {
     id: 'air-quality',
     title: 'Air Quality',
-    description: 'Air Quality delivered with precise execution and authority-ready planning.',
+    description: 'Advanced ventilation, filtration, and indoor air quality systems for healthier spaces.',
     image: 'https://images.unsplash.com/photo-1585338107529-13afc5f02586?auto=format&fit=crop&q=80&w=600',
     tags: ['Air Quality Systems', 'Offices'],
     href: '/services/air-quality',
@@ -167,7 +167,7 @@ const services = [
   {
     id: 'contracting',
     title: 'Contracting',
-    description: 'Contracting delivered with precise execution and authority-ready planning.',
+    description: 'Full-scope general contracting covering civil, structural, and finishing works.',
     image: 'https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&q=80&w=600',
     tags: ['General Contracting', 'All Sectors'],
     href: '/services/contracting',
@@ -175,7 +175,7 @@ const services = [
   {
     id: 'window-glazing',
     title: 'Window Glazing',
-    description: 'Window Glazing delivered with precise execution and authority-ready planning.',
+    description: 'High-performance architectural glass, storefronts, and acoustic glazing systems.',
     image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=600',
     tags: ['Window Glazing', 'Commercial'],
     href: '/services/window-glazing',

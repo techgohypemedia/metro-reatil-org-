@@ -47,17 +47,17 @@ const CAPABILITIES = [
 
 const PROFESSIONALS = [
   {
-    name: "John Doe",
+    name: "Rajesh Sharma",
     post: "Managing Director",
     image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=800"
   },
   {
-    name: "Jane Smith",
+    name: "Ananya Verma",
     post: "Lead Architect",
     image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=800"
   },
   {
-    name: "Michael Chen",
+    name: "Vikram Malhotra",
     post: "Project Manager",
     image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=800"
   }

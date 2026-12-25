@@ -8,25 +8,25 @@ const Testimonials = () => {
 
   const testimonials = [
     {
-      text: "I wanted to take a moment to express my gratitude for the exemplary effort and dedication that you and your team put into completing our project (Gerard Cafe at Adnoc station - Ajman) successfully and efficiently. Your attention to detail, creativity, and design truly shone through every step of the way.",
-      name: "Ahmad Masarani",
-      role: "Gerard Cafe",
+      text: "Metro Retail Solutions delivered our flagship retail showroom at DLF Mall of India ahead of schedule. Their attention to detail, custom millwork quality, and seamless mall-authority coordination stood out at every stage.",
+      name: "Arjun Mehta",
+      role: "Retail Operations Head, Safari Bags",
       photo: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=2070&auto=format&fit=crop",
-      logo: "/logo.png"
+      logo: "/logos/safari.png"
     },
     {
-      text: "Collaborating with Metro Retail Solutions has been truly seamless. Their expertise, attention to detail, and deep understanding of our vision have consistently stood out. Their professionalism and ease of working together make every project a delightful experience.",
-      name: "Naseem Abdul Khader",
-      role: "Al Rumooz Central Kitchen Equipment Installation LLC",
-      photo: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=2070&auto=format&fit=crop",
-      logo: ""
+      text: "Collaborating with Metro Retail Solutions has been truly seamless. Their expertise in turnkey retail fitouts, MEP execution, and deep understanding of brand guidelines made our multi-city store rollout effortless.",
+      name: "Priya Nair",
+      role: "Store Design Lead, Peachmode",
+      photo: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=2070&auto=format&fit=crop",
+      logo: "/logos/peachmode.png"
     },
     {
-      text: "Metro Retail Solutions truly exceeded our expectations with their impeccable execution of the full fit out project of our new restaurant at Khalidiyah Mall. Their professionalism, creative approach, and timely completion showcased their commitment.",
-      name: "Haris Kunnumpurath",
-      role: "Tandooriya Dhaba",
+      text: "Metro Retail Solutions exceeded our expectations with their impeccable execution of our new flagship outlet in Gurugram. Their professionalism, in-house manufacturing, and timely handover showcased their commitment.",
+      name: "Rohan Kapoor",
+      role: "Expansion Manager, Cashify",
       photo: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=2070&auto=format&fit=crop",
-      logo: ""
+      logo: "/logos/cashify.svg"
     }
   ];
 

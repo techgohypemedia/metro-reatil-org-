@@ -31,7 +31,7 @@ export const SUBCATEGORY_DATA: Record<string, any> = {
   },
   "3d-visualization": {
     title: "3D Visualization",
-    tagline: "Premium retail showrooms & office fitouts by Metro.",
+    tagline: "Photorealistic 3D architectural renders and spatial walkthroughs.",
     heroImage: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&q=80",
     desc: [
       "Our advanced 3D visualization and rendering services allow you to step inside your space before a single brick is laid. By utilizing industry-leading rendering engines and physical light simulation, we create hyper-realistic representations of your project. This critical phase removes the guesswork from the design process, enabling precise design decisions and immediate stakeholder approvals.",
@@ -163,7 +163,7 @@ export const SUBCATEGORY_DATA: Record<string, any> = {
   },
   "acoustic-solutions": {
     title: "Acoustic Solutions",
-    tagline: "Expert retail fitout works for showrooms and malls.",
+    tagline: "Precision soundproofing and acoustic paneling for quiet, focused spaces.",
     heroImage: "https://images.unsplash.com/photo-1604328698692-f76ea9498e76?auto=format&fit=crop&q=80",
     desc: [
       "In modern architecture, noise control is critical for focus, comfort, and productivity. Our specialized acoustic engineering team integrates advanced acoustic treatments seamlessly into your design, utilizing high-performance panels, baffles, and structural insulation to absorb, block, or diffuse sound waves effectively.",
@@ -344,7 +344,7 @@ export const SUBCATEGORY_DATA: Record<string, any> = {
   },
   "carpentry": {
     title: "Bespoke In-House Joinery",
-    tagline: "Premium retail showrooms & office fitouts by Metro.",
+    tagline: "Custom architectural millwork, cabinetry, and fixtures crafted in-house.",
     heroImage: "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&q=80&w=1200",
     desc: ["Book a free joinery consultation and let our craftsmen assess your requirements. We'll provide detailed designs and transparent pricing for your custom joinery project", "Introducing Metro Retail Signature range of luxury Fixtures for your store, Restaurants, Display, Kitchens cabinets, Vanities and wall panels.", "Custom bar counters and vanity units crafted for function and style."],
     stats: [
@@ -3089,7 +3089,7 @@ export const NESTED_SERVICE_DATA: Record<string, any> = {
   },
   "restaurant-fitout": {
     title: "Ready to Transform Your F & B?",
-    tagline: "Metro Retail builds premium office & mall fitouts.",
+    tagline: "Bespoke restaurant, cafe, and F&B fitouts built for Indian hospitality.",
     heroImage: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80",
     desc: ["We specialize in creating immersive F&B environments, from cozy cafes to luxury fine dining restaurants.", "Our turnkey restaurant fitout services cover everything from front-of-house aesthetics to commercial kitchen MEP."],
     stats: [
@@ -3155,7 +3155,7 @@ export const NESTED_SERVICE_DATA: Record<string, any> = {
   },
   "commercial-contractors": {
     title: "Ready for your Turnkey Project?",
-    tagline: "Expert retail fitout works for showrooms and malls.",
+    tagline: "End-to-end commercial contracting and turnkey fitout execution.",
     heroImage: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&q=80",
     desc: ["We offer complete turnkey interior solutions and commercial contracting for a seamless project delivery.", "From concept to handover, our team ensures quality, compliance, and timely execution."],
     stats: [
