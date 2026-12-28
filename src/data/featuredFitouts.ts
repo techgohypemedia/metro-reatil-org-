@@ -1152,7 +1152,7 @@ export const featuredFitouts: FeaturedFitout[] = [
     category: "RETAIL",
     subcategory: "CLOTHING AND FASHION",
     location: "South Extension Part 2, New Delhi",
-    img: "https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?q=80&w=2070&auto=format&fit=crop",
+    img: "/images/biba-flagship.jpg",
     intro: "Luxury Indian ethnic wear & bridal couture boutique featuring fluted brass hanging racks, arches, and grand bridal trial mirrors.",
     description: "A royal ethnic fashion destination designed with contemporary Mughal-inspired architectural arches, brushed champagne-gold garment gondolas, plush silk-carpeted bridal suites, and diffuse shadowless lighting.",
     gallery: [
@@ -1399,7 +1399,7 @@ export const featuredFitouts: FeaturedFitout[] = [
     category: "RETAIL",
     subcategory: "BEAUTY AND PERSONAL CARE",
     location: "Select CITYWALK, Saket, New Delhi",
-    img: "https://images.unsplash.com/photo-1596462502278-27bfdc403348?q=80&w=2080&auto=format&fit=crop",
+    img: "/images/nykaa-luxe-store.jpg",
     intro: "Luxury multi-brand beauty & cosmetics destination with illuminated vanity consultation bars, bespoke skincare islands, and fragrance pedestals.",
     description: "A flagship beauty boutique designed with rose-gold metallic trims, shadow-free daylight makeup testing mirrors, custom acrylic lipstick carousels, and high-lumen ceiling wash lighting.",
     gallery: [
