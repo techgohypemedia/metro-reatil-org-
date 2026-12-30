@@ -17,11 +17,20 @@ const FeaturedFitouts = () => {
 
   const minSwipeDistance = 50;
 
+  const residentialAllowed = ['KITCHENS', 'BEDROOMS'];
+  const matchesResidential = (project: (typeof featuredFitouts)[number]) =>
+    project.category !== 'RESIDENTIAL' ||
+    residentialAllowed.includes((project.subcategory || '').toUpperCase());
+
   const filtered = activeFilter === 'ALL'
     ? filterCategories.flatMap((category) =>
-      featuredFitouts.filter((project) => project.category === category).slice(0, 3)
+      featuredFitouts
+        .filter((project) => project.category === category && matchesResidential(project))
+        .slice(0, 3)
     )
-    : featuredFitouts.filter((project) => project.category === activeFilter);
+    : featuredFitouts.filter(
+      (project) => project.category === activeFilter && matchesResidential(project)
+    );
 
   useEffect(() => {
     setActiveIndex(0);
@@ -228,19 +237,29 @@ const FeaturedFitouts = () => {
 
         {shouldShowCarousel && (
           <div className="mt-8 md:mt-12 flex items-center justify-center gap-3">
-            {Array.from({ length: filtered.length }).map((_, index) => {
-              const isActive = index === activeIndex;
-              return (
-                <button
-                  key={index}
-                  type="button"
-                  onClick={() => setActiveIndex(index)}
-                  aria-label={`Show project set starting at ${index + 1}`}
-                  className={`h-2 rounded-full transition-all duration-300 ${isActive ? 'w-8 bg-brand-gold' : 'w-2 bg-brand-dark/20 hover:bg-brand-dark/40'
-                    }`}
-                />
-              );
-            })}
+            {(() => {
+              const maxDots = 5;
+              const total = filtered.length;
+              let start = 0;
+              if (total > maxDots) {
+                start = Math.max(0, Math.min(activeIndex - Math.floor(maxDots / 2), total - maxDots));
+              }
+              const visibleCount = Math.min(maxDots, total);
+              return Array.from({ length: visibleCount }).map((_, offset) => {
+                const index = start + offset;
+                const isActive = index === activeIndex;
+                return (
+                  <button
+                    key={index}
+                    type="button"
+                    onClick={() => setActiveIndex(index)}
+                    aria-label={`Show project set starting at ${index + 1}`}
+                    className={`h-2 rounded-full transition-all duration-300 ${isActive ? 'w-8 bg-brand-gold' : 'w-2 bg-brand-dark/20 hover:bg-brand-dark/40'
+                      }`}
+                  />
+                );
+              });
+            })()}
           </div>
         )}
       </div>
